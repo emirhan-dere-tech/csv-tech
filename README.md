@@ -1,4 +1,4 @@
-# csvtk - a cross-platform, efficient and practical CSV/TSV toolkit
+# CSV Data Investigation
 
 ## Introduction
 
@@ -14,6 +14,6 @@ apply similar operations with different datasets or purposes.
 but more code is needed to handle the header line. Shell commands do not
 support selecting columns with column names either.***
 
-`csvtk` is **convenient for rapid data investigation
+`csv` is **convenient for rapid data investigation
 and also easy to integrate into analysis pipelines**.
 It could save you lots of time in (not) writing Python/R scripts.
